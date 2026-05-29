@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="UX/UI designer portfolio with selected case studies, design process, outcomes, and contact details."
+    >
+    <title>Jamie Lim | UX/UI Designer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Jamie Lim home">JL</a>
+      <nav class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-pad" aria-labelledby="hero-title">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">UX/UI Designer Portfolio</p>
+          <h1 id="hero-title">Designing clear digital products with research, structure, and visual care.</h1>
+          <p class="hero-text">
+            I shape mobile apps, websites, and product experiences from messy user needs into calm, usable
+            interfaces. This portfolio highlights process, decisions, and outcomes across selected case studies.
+          </p>
+          <div class="hero-actions" aria-label="Portfolio actions">
+            <a class="button button-primary" href="mailto:hello@example.com">Contact me</a>
+            <a class="button button-secondary" href="#projects">View projects</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel reveal" aria-label="Portfolio snapshot">
+          <div class="metric">
+            <span class="metric-value">3</span>
+            <span class="metric-label">Featured case studies</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">UX</span>
+            <span class="metric-label">Research to interface design</span>
+          </div>
+          <div class="availability">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for selected projects
+          </div>
+        </aside>
+      </section>
+
+      <section class="section-pad project-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Selected Work</p>
+          <h2 id="projects-title">Case studies built around product problems, design choices, and outcomes.</h2>
+        </div>
+
+        <article class="project-card reveal">
+          <div class="project-visual project-visual-mobile" role="img" aria-label="Mobile wellness app interface placeholder">
+            <div class="phone-mockup">
+              <span></span>
+              <strong>Flow</strong>
+              <p>Personalized onboarding</p>
+            </div>
+          </div>
+          <div class="project-content">
+            <p class="project-type">Mobile App UX/UI</p>
+            <h3>Project One: Guided Wellness App</h3>
+            <p>
+              A mobile experience designed to help new users choose the right wellness plan without feeling
+              overwhelmed during onboarding.
+            </p>
+            <dl class="project-meta">
+              <div>
+                <dt>Role</dt>
+                <dd>UX research, IA, UI design</dd>
+              </div>
+              <div>
+                <dt>Timeline</dt>
+                <dd>6 weeks</dd>
+              </div>
+              <div>
+                <dt>Tools</dt>
+                <dd>Figma, FigJam, Maze</dd>
+              </div>
+            </dl>
+            <button class="case-toggle" type="button" aria-expanded="true" aria-controls="case-one">
+              <span>Read case study</span>
+              <span class="toggle-mark" aria-hidden="true"></span>
+            </button>
+          </div>
+          <div class="case-study" id="case-one">
+            <div>
+              <h4>Challenge</h4>
+              <p>Users dropped during onboarding because plan selection felt generic and required too many decisions too early.</p>
+            </div>
+            <div>
+              <h4>Process</h4>
+              <p>Mapped first-session anxiety points, simplified the decision tree, and prototyped a guided flow with progressive disclosure.</p>
+            </div>
+            <div>
+              <h4>Solution</h4>
+              <p>Introduced a conversational intake, plan preview cards, and a confirmation step that explains why each recommendation fits.</p>
+            </div>
+            <div>
+              <h4>Outcome</h4>
+              <p>Usability testing showed faster plan selection and clearer confidence signals before account creation.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual project-visual-dashboard" role="img" aria-label="SaaS dashboard interface placeholder">
+            <div class="dashboard-mockup">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+          <div class="project-content">
+            <p class="project-type">Responsive Web Product</p>
+            <h3>Project Two: Operations Dashboard</h3>
+            <p>
+              A responsive dashboard concept for teams who need to scan task status, exceptions, and performance
+              signals throughout the day.
+            </p>
+            <dl class="project-meta">
+              <div>
+                <dt>Role</dt>
+                <dd>Product UX, UI system, prototyping</dd>
+              </div>
+              <div>
+                <dt>Timeline</dt>
+                <dd>4 weeks</dd>
+              </div>
+              <div>
+                <dt>Tools</dt>
+                <dd>Figma, Notion, Hotjar</dd>
+              </div>
+            </dl>
+            <button class="case-toggle" type="button" aria-expanded="true" aria-controls="case-two">
+              <span>Read case study</span>
+              <span class="toggle-mark" aria-hidden="true"></span>
+            </button>
+          </div>
+          <div class="case-study" id="case-two">
+            <div>
+              <h4>Challenge</h4>
+              <p>Important alerts were buried inside dense tables, making repeated daily use slower than it needed to be.</p>
+            </div>
+            <div>
+              <h4>Process</h4>
+              <p>Audited existing workflows, grouped decisions by urgency, and designed a dashboard hierarchy for fast scanning.</p>
+            </div>
+            <div>
+              <h4>Solution</h4>
+              <p>Created clear status bands, compact metrics, persistent filters, and table rows optimized for comparison.</p>
+            </div>
+            <div>
+              <h4>Outcome</h4>
+              <p>The redesigned flow reduced cognitive load in review sessions and clarified the next best action for each state.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual project-visual-brand" role="img" aria-label="Brand and product redesign placeholder">
+            <div class="brand-board">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+          <div class="project-content">
+            <p class="project-type">Product Redesign</p>
+            <h3>Project Three: Creative Services Website</h3>
+            <p>
+              A refreshed brand and interface direction for a small creative studio that needed clearer service paths
+              and stronger inquiry intent.
+            </p>
+            <dl class="project-meta">
+              <div>
+                <dt>Role</dt>
+                <dd>UX strategy, visual design, web UI</dd>
+              </div>
+              <div>
+                <dt>Timeline</dt>
+                <dd>3 weeks</dd>
+              </div>
+              <div>
+                <dt>Tools</dt>
+                <dd>Figma, Illustrator, Webflow</dd>
+              </div>
+            </dl>
+            <button class="case-toggle" type="button" aria-expanded="true" aria-controls="case-three">
+              <span>Read case study</span>
+              <span class="toggle-mark" aria-hidden="true"></span>
+            </button>
+          </div>
+          <div class="case-study" id="case-three">
+            <div>
+              <h4>Challenge</h4>
+              <p>The existing site showed strong visuals but did not explain services, process, or fit for new clients.</p>
+            </div>
+            <div>
+              <h4>Process</h4>
+              <p>Reframed the offer hierarchy, rewrote page flows around client questions, and explored a sharper visual system.</p>
+            </div>
+            <div>
+              <h4>Solution</h4>
+              <p>Designed an editorial homepage with service pathways, proof points, project previews, and repeated contact prompts.</p>
+            </div>
+            <div>
+              <h4>Outcome</h4>
+              <p>The new structure gave visitors a clearer reason to inquire and made the studio's process easier to understand.</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="about section-pad" id="about" aria-labelledby="about-title">
+        <div class="about-copy reveal">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">I bring structure to ambiguity and polish to the final interface.</h2>
+          <p>
+            My work sits between user insight and visual execution. I like turning rough product goals into
+            journeys, wireframes, prototypes, and interface systems that help teams move with confidence.
+          </p>
+        </div>
+        <div class="skills-grid reveal" aria-label="Skills and tools">
+          <section>
+            <h3>Research</h3>
+            <p>Interviews, journey maps, usability testing, insight synthesis.</p>
+          </section>
+          <section>
+            <h3>UX Design</h3>
+            <p>Information architecture, user flows, wireframes, prototypes.</p>
+          </section>
+          <section>
+            <h3>UI Systems</h3>
+            <p>Responsive layouts, components, design tokens, interaction states.</p>
+          </section>
+          <section>
+            <h3>Tools</h3>
+            <p>Figma, FigJam, Maze, Notion, Webflow, basic HTML/CSS.</p>
+          </section>
+        </div>
+      </section>
+
+      <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+        <div class="contact-inner reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Have a product, website, or interface that needs sharper UX?</h2>
+          <p>
+            Send a short note about the project, timeline, and what you want to improve. I will reply with next
+            steps and availability.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="mailto:hello@example.com">hello@example.com</a>
+            <a class="button button-secondary" href="#" aria-label="Download CV placeholder">Download CV</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Jamie Lim. Replace this text with your name and final contact details.</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
